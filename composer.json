@@ -1,0 +1,19 @@
+{
+    "name": "student/lab-composer",
+    "description": "Lab 13",
+    "authors": [
+        {
+            "name": "Кучмук Атем",
+            "email": "arkuchmuk@example.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "nesbot/carbon": "*"
+    },
+        "autoload": {
+        "psr-4": {
+            "LabComposer\\": "src/"
+        }
+    }
+}
